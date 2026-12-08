@@ -1,5 +1,5 @@
 <h1 align="center">
-  Olá, eu sou o <a href="https://github.com/joaozin14">João Henrique</a> 👋
+  Olá, eu sou o João Henrique👋
 </h1>
 
 <p align="center">

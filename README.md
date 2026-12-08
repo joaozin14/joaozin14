@@ -100,4 +100,4 @@
 
 ---
 
-<p align="center"><i>⚡ Automatizando o mundo, um script Python de cada vez.</i></p>
+<p align="center"><i>⚡ Automatizando o mundo, um script de cada vez.</i></p>
